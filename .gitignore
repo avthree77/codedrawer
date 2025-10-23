@@ -1,0 +1,25 @@
+# CodeDrawer - Ignore personal data and system files
+
+# Personal action configurations
+actions.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Exclude everything in Documents by default, then whitelist CodeDrawer files
+/*
+!code_drawer_a_simple_button_launcher_for_terminal_commands_python_mac_os_windows_linux.py
+!CodeDrawer.command
+!CodeDrawer_README.md
+!README.md
+!.gitignore
+!LICENSE
